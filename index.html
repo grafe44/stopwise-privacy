@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stopwise Privacy Policy</title>
+<style>
+  :root { --ink:#111214; --muted:#4b5563; --accent:#FFD60A; --bg:#f7f7f5; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e8ecef; --muted:#b4bec8; --bg:#111214; } }
+  body { margin:0; background:var(--bg); color:var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { display:flex; align-items:center; gap:14px; margin-bottom:8px; }
+  .badge { width:44px; height:44px; border-radius:12px; background:var(--accent); display:grid; place-items:center; flex:none; }
+  h1 { font-size: 30px; margin: 0; line-height:1.2; }
+  h2 { font-size: 20px; margin: 32px 0 6px; }
+  p, li { margin: 6px 0; }
+  .muted { color: var(--muted); }
+  ul { padding-left: 22px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="badge" aria-hidden="true">
+      <svg width="30" height="30" viewBox="30 22 48 64"><path d="M54 84 C46 72 32 62 32 47 A22 22 0 1 1 76 47 C76 62 62 72 54 84 Z" fill="#111214"/><polyline points="44,47 51,54 64,40" fill="none" stroke="#FFD60A" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+    <h1>Stopwise Privacy Policy</h1>
+  </header>
+  <p class="muted">Effective December 20, 2026</p>
+
+  <p>Stopwise helps delivery drivers sort the packages in their car by stop and zone. This policy explains what the app does with information. The short version: <strong>everything stays on your phone. Stopwise does not collect, send or share any of your data.</strong></p>
+
+  <h2>No internet access</h2>
+  <p>Stopwise does not have the internet permission, so it cannot send anything off your phone. It has no account, sign-in, ads, analytics or tracking.</p>
+
+  <h2>Information the app uses, on your phone only</h2>
+  <ul>
+    <li><strong>Camera.</strong> Used to read package barcodes and the address printed on labels. Images are read on the phone by Google ML Kit's built-in, offline models. They are not saved or sent anywhere.</li>
+    <li><strong>Screenshots and screen recordings you choose.</strong> When you import an itinerary, the app reads the text in the images or video you pick, on the phone. It keeps only stop numbers, house numbers, streets, unit numbers and package codes, not the images themselves.</li>
+    <li><strong>Route data.</strong> Package codes, stop numbers, delivery status, your zone setup and the house number and street for each stop are stored in the app's private storage. Customer names are not collected.</li>
+    <li><strong>Route backup.</strong> During a route, the app saves a backup file named <code>stopwise-route-backup.json</code> in your phone's Downloads/Stopwise folder, so the route can be restored if the app is reinstalled. It is deleted automatically when every package is delivered or you start a new route.</li>
+    <li><strong>Settings.</strong> Your theme, scanner and sound preferences are stored on the phone.</li>
+  </ul>
+
+  <h2>How long data is kept</h2>
+  <p>Addresses and packages are cleared when you tap Start new route. Your zone setup and settings stay until you change them or uninstall the app. Uninstalling removes everything except a route backup that hasn't been deleted yet, which you can delete from Downloads/Stopwise.</p>
+
+  <h2>Sharing</h2>
+  <p>Stopwise does not share data with anyone. If you use the app's "Send what was read" troubleshooting option, the app opens your phone's share menu, and you decide where that text goes.</p>
+
+  <h2>Not affiliated with any delivery company</h2>
+  <p>Stopwise is an independent tool. It never connects to, signs in to or reads data from any delivery app or account.</p>
+
+  <h2>Children</h2>
+  <p>Stopwise is meant for adult delivery drivers and is not directed at children.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: email address coming soon.</p>
+</main>
+</body>
+</html>
